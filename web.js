@@ -18,7 +18,7 @@ app.set('views','./views');
 app.set('view engine','ejs');
 
 //setup static file
-app.use(express.static(path.join(process.cwd(),'public')))
+app.use(express.static(path.join(process.cwd(),'')))
 
 //route
 app.use('/',route)
